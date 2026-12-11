@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QueueLess – Real-Time Digital Queue Management System
 
 A production-grade, full-stack real-time queue management platform built with React, Node.js, Express, MongoDB, and Socket.IO. QueueLess eliminates long physical queues in hospitals, banks, government offices, salons, and customer service centres by allowing customers to book digital tokens, track live queue positions, receive turn notifications, and navigate nearby service centres.
@@ -117,3 +118,6 @@ Frontend runs on `http://localhost:3000`.
 | **Provider (Pending)** | `citycivic@provider.com` | `Provider@123` | **Pending** | Test Admin Approval workflow |
 | **Customer 1** | `john@customer.com` | `Customer@123` | Active | Active live token in queue |
 | **Customer 2** | `priya@customer.com` | `Customer@123` | Active | Waiting token in line |
+=======
+# Digital_Queue_Management_System
+>>>>>>> 23fd3fcd1904a820c69136307c995b2a6bd0a431
